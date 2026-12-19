@@ -48,6 +48,7 @@ files.
 - Service root: `backend`
 - Install command: `pip install -r requirements.txt`
 - Start command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+- Health check endpoint: `GET /health` (returns `{"status":"ok"}`)
 - `GOOGLE_API_KEY`: required secret from Google AI Studio. Never use a
   `NEXT_PUBLIC_` prefix for this key.
 - `BACKEND_CORS_ORIGINS`: comma-separated allowed frontend origins, for example

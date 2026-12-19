@@ -40,6 +40,12 @@ class ChatResponse(BaseModel):
 def home():
     return {"message": "DSA Mentor Agent is running"}
 
+
+@app.get("/health")
+def health():
+    return {"status": "ok"}
+
+
 @app.post("/chat", response_model=ChatResponse)
 def chat(request: ChatRequest):
 
